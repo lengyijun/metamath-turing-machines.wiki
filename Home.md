@@ -6,4 +6,5 @@ astmachine -> State
 astmachine -> Subroutine
 
 向右 +1
+
 向左 -1
